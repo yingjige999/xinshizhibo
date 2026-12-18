@@ -1,0 +1,1219 @@
+#EXTM3U
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV1
+http://120.238.84.45:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV2
+http://120.238.84.45:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV3
+http://120.238.84.45:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV4
+http://120.238.84.45:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV5
+http://120.238.84.45:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV5+
+http://120.238.84.45:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV6
+http://120.238.84.45:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV7
+http://120.238.84.45:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV8
+http://120.238.84.45:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV9
+http://120.238.84.45:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV10
+http://120.238.84.45:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV11
+http://120.238.84.45:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV12
+http://120.238.84.45:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV13
+http://120.238.84.45:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV14
+http://120.238.84.45:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV15
+http://59.172.112.202:8000/hls/15/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV17
+http://120.238.84.45:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",湖南卫视
+http://120.238.84.45:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",浙江卫视
+http://120.238.84.45:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",江苏卫视
+http://120.238.84.45:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",东方卫视
+http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",深圳卫视
+http://120.238.84.45:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CHC家庭电影
+http://120.238.84.45:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CHC动作电影
+http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",凤凰中文台
+http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",明珠台
+http://120.238.84.45:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",翡翠台
+http://120.238.84.45:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",黑龙江卫视
+http://120.238.84.45:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",北京卫视
+http://120.238.84.45:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",天津卫视
+http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",山东卫视
+http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",江西卫视
+http://120.238.84.45:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",湖北卫视
+http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",辽宁卫视
+http://120.238.84.45:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",贵州卫视
+http://120.238.84.45:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",四川卫视
+http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",金鹰纪实
+http://120.238.84.45:9901/tsfile/live/1059_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",安徽卫视
+http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",中国教育
+http://120.238.84.45:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",山东教育
+http://120.238.84.45:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",重庆卫视
+http://120.238.84.45:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",河北卫视
+http://120.238.84.45:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",东南卫视
+http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",吉林卫视
+http://120.238.84.45:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",广西卫视
+http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",河南卫视
+http://120.238.84.45:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",云南卫视
+http://120.238.84.45:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",陕西卫视
+http://120.238.84.45:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",山西卫视
+http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",内蒙古
+http://120.238.84.45:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",青海卫视
+http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",旅游卫视
+http://120.238.84.45:9901/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",宁夏卫视
+http://120.238.84.45:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",西藏卫视
+http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",甘肃卫视
+http://120.238.84.45:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",兵团卫视
+http://120.238.84.45:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",相声小品
+http://120.238.84.45:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",第一剧场
+http://120.238.84.45:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",风云足球
+http://120.238.84.45:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",世界地理
+http://120.238.84.45:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",风云音乐
+http://120.238.84.45:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",风云剧场
+http://120.238.84.45:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",怀旧剧场
+http://120.238.84.45:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",央视文化
+http://120.238.84.45:9901/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",岭南戏曲
+http://120.238.84.45:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV兵器
+http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",新视觉
+http://120.238.84.45:9901/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",劲爆体育
+http://120.238.84.45:9901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",广东卫视
+http://120.238.84.45:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",广东珠江
+http://120.238.84.45:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",广东体育
+http://120.238.84.45:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",梅州-1
+http://120.238.84.45:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",梅州-2
+http://120.238.84.45:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",梅州山歌文艺
+http://120.238.84.45:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",梅州导视
+http://120.238.84.45:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",广东新闻
+http://120.238.84.45:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",广东公共
+http://120.238.84.45:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",都市剧场
+http://120.238.84.45:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV1
+http://120.238.84.45:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",广东经济
+http://120.238.84.45:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",大湾区卫视
+http://120.238.84.45:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",广东影视
+http://120.238.84.45:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",广东少儿
+http://120.238.84.45:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",梅县台
+http://120.238.84.45:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",少儿卫视
+http://120.238.84.45:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",金鹰卡通
+http://120.238.84.45:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",炫动卡通
+http://120.238.84.45:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",嘉佳卡通
+http://120.238.84.45:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",少儿动画
+http://120.238.84.45:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",经典电影
+http://120.238.84.45:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",谍战剧场
+http://120.238.84.45:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV1
+http://121.57.88.206:898/hls/1/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV2
+http://121.57.88.206:898/hls/2/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV3
+http://121.57.88.206:898/hls/3/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV4
+http://121.57.88.206:898/hls/4/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV5
+http://121.57.88.206:898/hls/5/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV5+
+http://121.57.88.206:898/hls/18/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV6
+http://121.57.88.206:898/hls/6/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV7
+http://121.57.88.206:898/hls/7/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV8
+http://121.57.88.206:898/hls/8/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV9
+http://121.57.88.206:898/hls/9/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV10
+http://121.57.88.206:898/hls/10/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV11
+http://121.57.88.206:898/hls/11/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",CCTV17
+http://121.57.88.206:898/hls/17/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",湖南卫视
+http://222.90.21.30:9901/hls/18/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",东方卫视
+http://222.90.21.30:9901/hls/20/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",浙江卫视
+http://222.90.21.30:9901/hls/21/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",广东卫视
+http://222.90.21.30:9901/hls/22/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",深圳卫视
+http://221.226.51.220:50081/newlive/live/hls/32/live.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",湖北卫视
+http://222.90.21.30:9901/hls/19/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",山东卫视
+http://222.90.21.30:9901/hls/26/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",金鹰纪实
+http://222.90.21.30:9901/hls/27/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",黑龙江卫视
+http://222.90.21.30:9901/hls/28/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",重庆卫视
+http://222.90.21.30:9901/hls/29/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",东南卫视
+http://222.90.21.30:9901/hls/30/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",河南卫视
+http://222.90.21.30:9901/hls/31/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",山西卫视
+http://222.90.21.30:9901/hls/32/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",贵州卫视
+http://222.90.21.30:9901/hls/34/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",吉林卫视
+http://222.90.21.30:9901/hls/35/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",甘肃卫视
+http://222.90.21.30:9901/hls/36/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",海南卫视
+http://222.90.21.30:9901/hls/37/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",辽宁卫视
+http://222.90.21.30:9901/hls/38/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",辽宁卫视
+http://222.90.21.30:9901/hls/39/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",内蒙古卫视
+http://222.90.21.30:9901/hls/40/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",新疆卫视
+http://222.90.21.30:9901/hls/41/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",青海卫视
+http://222.90.21.30:9901/hls/42/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",天津卫视
+http://222.90.21.30:9901/hls/43/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",河北卫视
+http://222.90.21.30:9901/hls/44/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",四川卫视
+http://222.90.21.30:9901/hls/45/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",陕西卫视
+http://222.90.21.30:9901/hls/46/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",影迷
+http://222.90.21.30:9901/hls/55/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",凤凰资讯
+http://222.90.21.30:9901/hls/58/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",兵团卫视
+http://222.90.21.30:9901/hls/65/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",农林卫视
+http://222.90.21.30:9901/hls/66/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",延边卫视
+http://222.90.21.30:9901/hls/67/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",厦门卫视
+http://222.90.21.30:9901/hls/68/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",重庆卫视
+http://222.90.21.30:9901/hls/69/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",都市青春
+http://222.90.21.30:9901/hls/70/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",陕西银龄
+http://222.90.21.30:9901/hls/71/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",陕西新闻
+http://222.90.21.30:9901/hls/72/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",内蒙少儿
+http://121.57.88.206:898/hls/40/index.m3u8
+#EXTINF:-1 group-title="📺央卫IPTV",深圳卫视
+http://221.226.51.220:50081/newlive/live/hls/32/live.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV1
+http://121.57.88.206:898/hls/1/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV3
+http://59.172.112.202:8000/hls/3/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV4
+http://121.57.88.206:898/hls/4/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV5
+http://59.172.112.202:8000/hls/5/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV5+
+http://121.57.88.206:898/hls/18/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV6
+http://121.57.88.206:898/hls/6/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV7
+http://121.57.88.206:898/hls/7/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV8
+http://59.172.112.202:8000/hls/8/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV9
+http://121.57.88.206:898/hls/9/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV11
+http://59.172.112.202:8000/hls/11/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV13
+http://59.172.112.202:8000/hls/13/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV15
+http://59.172.112.202:8000/hls/15/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV17
+http://121.57.88.206:898/hls/17/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV4K
+http://192.151.150.154/live/cctv4k.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV8K
+http://107.150.60.122/live/cctv8k.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CGTN法语
+http://mg.cttv.vip/609006476
+#EXTINF:-1 group-title="📺央卫网络",CGTN俄语
+http://mg.cttv.vip/609006446
+#EXTINF:-1 group-title="📺央卫网络",CGTN西班牙语
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CGTN外语纪录
+http://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV风云剧场
+http://198.204.228.26/live/fyjc.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV第一剧场
+http://198.204.228.26/live/dyjc.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV怀旧剧场
+http://198.204.228.26/live/hjjc.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV世界地理
+http://198.204.228.26/live/sjdl.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV风云音乐
+http://198.204.228.26/live/fyyy.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV兵器科技
+http://198.204.228.26/live/gfjs.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV风云足球
+http://198.204.228.26/live/fyzq.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV高尔夫·网球
+http://198.204.228.26/live/gefwq.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV女性时尚
+http://198.204.228.26/live/nxss.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV央视文化精品
+http://198.204.228.26/live/yswh.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV央视台球
+http://198.204.228.26/live/ystq.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV电视指南
+http://198.204.228.26/live/dszn.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CCTV卫生健康
+http://198.204.228.26/live/wsjk.m3u8
+#EXTINF:-1 group-title="📺央卫网络",湖南卫视
+http://59.172.112.202:8000/hls/18/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",江苏卫视
+http://59.172.112.202:8000/hls/20/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",浙江卫视
+http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+#EXTINF:-1 group-title="📺央卫网络",东方卫视
+http://59.172.112.202:8000/hls/21/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",深圳卫视
+http://59.172.112.202:8000/hls/24/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",北京卫视
+http://59.172.112.202:8000/hls/22/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",湖北卫视
+http://59.172.112.202:8000/hls/17/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",广东卫视
+http://59.172.112.202:8000/hls/23/index.m3u8
+#EXTINF:-1 group-title="📺央卫网络",广西卫视
+http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",黑龙江卫视
+http://120.238.84.45:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",重庆卫视
+http://120.238.84.45:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",河南卫视
+http://xn--z6ut02b.xn--qoqw77q.top/iptv.php?id=hnws
+#EXTINF:-1 group-title="📺央卫网络",安徽卫视
+http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",山东卫视
+http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",天津卫视
+http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",内蒙古卫视
+http://120.238.84.45:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",云南卫视
+http://120.238.84.45:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",山西卫视
+http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",甘肃卫视
+http://120.238.84.45:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",西藏卫视
+http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央卫网络",厦门卫视
+http://198.204.228.26/live/xmws.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CETV1
+http://120.237.39.10:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="📺央卫网络",CETV3
+http://107.150.60.122/live/cetv3.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CEC文化
+http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CEC旅游
+http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CEC教育
+http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
+#EXTINF:-1 group-title="📺央卫网络",CEC健康
+http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
+#EXTINF:-1 group-title="📺央卫网络",Vevo 流行
+https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
+#EXTINF:-1 group-title="高清4K",湖南卫视4K
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 group-title="高清4K",浙江卫视4K
+http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+#EXTINF:-1 group-title="高清4K",广州南国都市4K
+http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8
+#EXTINF:-1 group-title="香港频道",翡翠台
+http://211.97.63.3:3443/hls/541/index.m3u8
+#EXTINF:-1 group-title="香港频道",明珠台
+http://173.208.234.146/live/pearl.m3u8
+#EXTINF:-1 group-title="四季台湾",凤凰中文
+http://183.239.248.218:8181/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰中文
+http://120.198.86.186:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰中文
+http://120.198.86.251:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰资讯
+http://183.239.248.218:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰资讯
+http://183.239.248.218:8181/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰香港
+http://183.239.248.218:8181/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰资讯
+http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
+#EXTINF:-1 group-title="四季台湾",凤凰中文
+http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
+#EXTINF:-1 group-title="四季台湾",凤凰香港
+http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
+#EXTINF:-1 group-title="四季台湾",凤凰台
+http://183.234.143.5:9902/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰中文
+http://120.198.86.186:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰中文
+http://120.198.86.251:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰中文
+http://183.239.248.218:8181/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰中文
+http://183.239.248.218:8181/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰中文台
+http://120.238.84.45:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰资讯
+http://183.239.248.218:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰资讯
+http://120.198.86.251:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰资讯 高清
+http://183.239.248.218:8181/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰香港 高清
+http://183.239.248.218:8181/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="四季台湾",凤凰资讯台
+http://120.234.44.98:18180/TV00000000000000000009@HHZT
+#EXTINF:-1 group-title="四季台湾",凤凰香港台
+http://120.234.44.98:18180/TV00000000000000000024@HHZT
+#EXTINF:-1 group-title="四季台湾",中天新闻
+http://111.0.115.129:8081/live/000ztxw.m3u8
+#EXTINF:-1 group-title="四季台湾",中天新闻
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+#EXTINF:-1 group-title="四季台湾",寰宇新闻
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
+#EXTINF:-1 group-title="四季台湾",中视经典
+http://167.88.62.43:64008/0.ts
+#EXTINF:-1 group-title="四季台湾",中视箐采
+http://167.88.62.43:64009/0.ts
+#EXTINF:-1 group-title="四季台湾",美食星球
+http://167.88.62.43:64017/0.ts
+#EXTINF:-1 group-title="四季台湾",非凡新闻
+http://167.88.62.43:64018/0.ts
+#EXTINF:-1 group-title="全球节目",凤凰中文
+http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8#http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
+#EXTINF:-1 group-title="全球节目",凤凰资讯
+http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8#http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+#EXTINF:-1 group-title="全球节目",凤凰香港
+http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8#http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
+#EXTINF:-1 group-title="全球节目",国环球电视台UTV
+http://utv1.hqtvzb.com:9999/hls/world.m3u8
+#EXTINF:-1 group-title="全球节目",泰国
+http://45.144.166.242:1935/MCOT/t3_mcot/chunklist.m3u8
+#EXTINF:-1 group-title="全球节目",半岛新闻
+http://live-hls-web-aja.getaj.net/AJA/02.m3u8
+#EXTINF:-1 group-title="全球节目",Newsmax
+http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:-1 group-title="全球节目",WFC
+http://cdn.wfc.tv/cdn/stream-eng-1080p.m3u8
+#EXTINF:-1 group-title="全球节目",MTVlive
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 group-title="全球节目",红牛极限
+http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
+#EXTINF:-1 group-title="全球节目",中旺电视
+http://38.64.72.148/hls/modn/list/4010/chunklist1.m3u8
+#EXTINF:-1 group-title="全球节目",东森中国台
+http://38.64.72.148/hls/modn/list/2003/chunklist1.m3u8
+#EXTINF:-1 group-title="全球节目",东森超视
+http://38.64.72.148/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 group-title="全球节目",东森美洲
+http://38.64.72.148/hls/modn/list/2016/chunklist0.m3u8
+#EXTINF:-1 group-title="全球节目",汉天卫视
+http://38.64.72.148/hls/modn/list/4025/chunklist1.m3u8
+#EXTINF:-1 group-title="全球节目",东森AMERICA
+http://38.64.72.148:80/hls/modn/list/2015/playlist.m3u8
+#EXTINF:-1 group-title="全球节目",韩国Arirang (Opt-1)
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 group-title="全球节目",美国Free IPTV
+http://stream.srg-ssr.ch/m/rsj/mp3_128
+#EXTINF:-1 group-title="全球节目",美国July.12.2018
+http://stream.srg-ssr.ch/m/rsc_de/mp3_128
+#EXTINF:-1 group-title="全球节目",美国Red Bull TV SD
+http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
+#EXTINF:-1 group-title="全球节目",意大利Canale 7
+http://wms.shared.streamshow.it:1935/canale7/canale7/live.m3u8
+#EXTINF:-1 group-title="全球节目",意大利SuperTV
+http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8
+#EXTINF:-1 group-title="全球节目",俄罗斯First Music (Opt-3)
+http://rtmp.one.by:1200
+#EXTINF:-1 group-title="全球节目",波兰TV Torun
+http://217.173.176.107:1935/live/ngrp:tvk.stream_all/master.m3u8
+#EXTINF:-1 group-title="全球节目",乌克兰100% News
+http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
+#EXTINF:-1 group-title="全球节目",斯洛伐克TV 8
+http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/chunklist_w974670813.m3u8
+#EXTINF:-1 group-title="全球节目",伊朗PBC Tapesh TV
+http://iptv.tapesh.tv/tapesh/playlist.m3u8
+#EXTINF:-1 group-title="全球节目",卡特尔Al Jazeera 阿语
+http://live-hls-web-aja.getaj.net/AJA/index.m3u8
+#EXTINF:-1 group-title="全球节目",俄罗斯BRIDGE DELUXE
+http://194.143.150.123:8080/udp/239.195.5.213:1234
+#EXTINF:-1 group-title="全球节目",美国MTV LIVE
+http://23.237.104.106:8080/USA_MTV_LIVE/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="全球节目",Cinemax精选
+http://23.237.104.106:8080/USA_MOREMAX/mono.m3u8
+#EXTINF:-1 group-title="全球节目",Cinemax经典
+http://23.237.104.106:8080/USA_5STARMAX/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="全球节目",BOOMERANG
+http://23.237.104.106:8080/USA_BOOMERANG/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="全球节目",Animal lPlanet
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="全球节目",美国NBA
+http://23.237.104.106:8080/USA_NBA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="全球节目",🇱🇰斯里兰卡Mon Tamil TV
+http://198.144.149.206:8080/MONTAMIL_CINEMA/index.m3u8?token=GTR
+#EXTINF:-1 group-title="全球节目",🇲🇽墨西哥Alcarria TV
+http://cls.alcarria.tv/live/alcarriatv-livestream.m3u8
+#EXTINF:-1 group-title="全球节目",🇨🇷哥斯达黎加Canal 8
+http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+#EXTINF:-1 group-title="全球节目",🇹🇷土耳其TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="全球节目",🇹🇭泰国Thai PBS
+http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8
+#EXTINF:-1 group-title="全球节目",🇬🇧英国Desi Plus
+http://cdn2.live247stream.com/desiplus/tv/playlist.m3u8
+#EXTINF:-1 group-title="全球节目",🇸🇬新加坡Channel News Asia
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 group-title="全球节目",🇶🇦卡塔尔Al Jazeera Arabic
+http://live-hls-web-aja.getaj.net/AJA/02.m3u8
+#EXTINF:-1 group-title="全球节目",🇦🇫阿富汗5AAB TV
+http://158.69.124.9:1935/5aabtv/5aabtv/chunklist_w2029417072.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 group-title="全球节目",🇰🇷韩国AriangTV
+http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
+#EXTINF:-1 group-title="全球节目",🇺🇸美国Fox weather
+https://247wlive.foxweather.com/stream/index_1280x720.m3u8
+#EXTINF:-1 group-title="全球节目",🇺🇸美国Pac-12 Network
+https://pac12-samsungus.amagi.tv/playlist480_p.m3u8
+#EXTINF:-1 group-title="全球节目",🇮🇳印度9Bharatvarsh
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/pub-iotv9hinjzgtpe/live_720p/chunks.m3u8
+#EXTINF:-1 group-title="✨明星剧场",成龙
+http://cfss.cc/cdn/huya/11342386.flv
+#EXTINF:-1 group-title="✨明星剧场",陈情令
+http://cfss.cc/cdn/huya/29465862.flv
+#EXTINF:-1 group-title="✨明星剧场",大时代
+http://cfss.cc/cdn/huya/23865161.flv
+#EXTINF:-1 group-title="✨明星剧场",柳舟计
+http://cfss.cc/cdn/huya/23860039.flv
+#EXTINF:-1 group-title="✨明星剧场",大秦赋
+http://cfss.cc/cdn/huya/23903130.flv
+#EXTINF:-1 group-title="✨明星剧场",封神榜
+http://cfss.cc/cdn/huya/29465849.flv
+#EXTINF:-1 group-title="✨明星剧场",洗冤录
+http://cfss.cc/cdn/huya/29465851.flv
+#EXTINF:-1 group-title="✨明星剧场",创世纪
+http://cfss.cc/cdn/huya/23749083.flv
+#EXTINF:-1 group-title="✨明星剧场",大时代
+http://cfss.cc/cdn/huya/23865161.flv
+#EXTINF:-1 group-title="✨明星剧场",柳舟计
+http://cfss.cc/cdn/huya/23860039.flv
+#EXTINF:-1 group-title="✨明星剧场",大秦赋
+http://cfss.cc/cdn/huya/23903130.flv
+#EXTINF:-1 group-title="✨明星剧场",封神榜
+http://cfss.cc/cdn/huya/29465849.flv
+#EXTINF:-1 group-title="✨明星剧场",寻秦记
+http://cfss.cc/cdn/huya/29465848.flv
+#EXTINF:-1 group-title="✨明星剧场",洗冤录
+http://cfss.cc/cdn/huya/29465851.flv
+#EXTINF:-1 group-title="✨明星剧场",创世纪
+http://cfss.cc/cdn/huya/29465852.flv
+#EXTINF:-1 group-title="✨明星剧场",刘德华
+http://cfss.cc/cdn/huya/11342424.flv
+#EXTINF:-1 group-title="✨明星剧场",洪金宝
+http://cfss.cc/cdn/huya/11279251.flv
+#EXTINF:-1 group-title="✨明星剧场",埋堆堆
+http://cfss.cc/cdn/huya/23903123.flv
+#EXTINF:-1 group-title="✨明星剧场",埋堆堆2
+http://cfss.cc/cdn/huya/23864973.flv
+#EXTINF:-1 group-title="✨明星剧场",王晶电影
+http://cfss.cc/cdn/huya/11602058.flv
+#EXTINF:-1 group-title="✨明星剧场",功夫电影
+http://cfss.cc/cdn/huya/11352941.flv
+#EXTINF:-1 group-title="✨明星剧场",猫和老鼠
+http://cfss.cc/cdn/huya/11352879.flv
+#EXTINF:-1 group-title="✨明星剧场",强森电影
+http://cfss.cc/cdn/huya/21059581.flv
+#EXTINF:-1 group-title="✨明星剧场",金庸武侠
+http://cfss.cc/cdn/huya/11342435.flv
+#EXTINF:-1 group-title="✨明星剧场",永夜星河
+http://cfss.cc/cdn/huya/23734169.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_武侠
+http://cfss.cc/cdn/huya/11342427.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_玄幻
+http://cfss.cc/cdn/huya/11342414.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_国产
+http://cfss.cc/cdn/huya/11352973.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_洪金宝
+http://cfss.cc/cdn/huya/11279251.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_斯坦森
+http://cfss.cc/cdn/huya/21059588.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_功夫片
+http://cfss.cc/cdn/huya/11352941.flv
+#EXTINF:-1 group-title="✨明星剧场",剧集_老三国
+http://cfss.cc/cdn/huya/11602081.flv
+#EXTINF:-1 group-title="✨明星剧场",猫和老鼠动漫
+http://cfss.cc/cdn/huya/11352879.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_不挤影院
+http://cfss.cc/cdn/huya/11352897.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_许氏三杰
+http://cfss.cc/cdn/huya/11602033.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_高分动作
+http://cfss.cc/cdn/huya/11352884.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_国产悬疑
+http://cfss.cc/cdn/huya/11342395.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_黑帮斗争
+http://cfss.cc/cdn/huya/11342419.flv
+#EXTINF:-1 group-title="✨明星剧场",电影_喜乐影院
+http://cfss.cc/cdn/huya/21059580.flv
+#EXTINF:-1 group-title="✨明星剧场",亮剑
+http://cfss.cc/cdn/huya/30080238.flv
+#EXTINF:-1 group-title="✨明星剧场",雪豹
+http://cfss.cc/cdn/huya/29580970.flv
+#EXTINF:-1 group-title="🎬电影轮播",粤语星爷电影
+http://cfss.cc/cdn/huya/11336587.flv
+#EXTINF:-1 group-title="🎬电影轮播",粤语星爷电影
+http://cfss.cc/cdn/huya/11336587.flv
+#EXTINF:-1 group-title="🎬电影轮播",渗透电视轮播
+http://cfss.cc/cdn/huya/30080244.flv
+#EXTINF:-1 group-title="🎬电影轮播",放映厅播频道
+http://cfss.cc/cdn/huya/11602077.flv
+#EXTINF:-1 group-title="🎬电影轮播",刘德华播频道
+http://cfss.cc/cdn/huya/11342424.flv
+#EXTINF:-1 group-title="🎬电影轮播",许冠英播频道
+http://cfss.cc/cdn/huya/11601972.flv
+#EXTINF:-1 group-title="🎬电影轮播",李连杰播频道
+http://cfss.cc/cdn/huya/11342390.flv
+#EXTINF:-1 group-title="🎬电影轮播",甄子丹播频道
+http://cfss.cc/cdn/huya/11352935.flv
+#EXTINF:-1 group-title="🎬电影轮播",周润发播频道
+http://cfss.cc/cdn/huya/11342387.flv
+#EXTINF:-1 group-title="🎬电影轮播",周星星播频道
+http://cfss.cc/cdn/huya/11336587.flv
+#EXTINF:-1 group-title="🎬电影轮播",洪金宝播频道
+http://cfss.cc/cdn/huya/11279251.flv
+#EXTINF:-1 group-title="🎬电影轮播",梁家辉播频道
+http://cfss.cc/cdn/huya/11342429.flv
+#EXTINF:-1 group-title="🎬电影轮播",洪金宝播频道
+http://cfss.cc/cdn/huya/11279251.flv
+#EXTINF:-1 group-title="🎬电影轮播",五福星播频道
+http://cfss.cc/cdn/huya/11282233.flv
+#EXTINF:-1 group-title="🎬电影轮播",古天乐播频道
+http://cfss.cc/cdn/huya/11602041.flv
+#EXTINF:-1 group-title="🎬电影轮播",邱淑贞播频道
+http://cfss.cc/cdn/huya/11352949.flv
+#EXTINF:-1 group-title="🎬电影轮播",周海媚播频道
+http://cfss.cc/cdn/huya/11279247.flv
+#EXTINF:-1 group-title="🎬电影轮播",星爷频道
+http://cfss.cc/cdn/huya/11342412.flv
+#EXTINF:-1 group-title="🎬电影轮播",英叔频道
+http://cfss.cc/cdn/huya/11342421.flv
+#EXTINF:-1 group-title="🎬电影轮播",成龙频道
+http://cfss.cc/cdn/huya/11342386.flv
+#EXTINF:-1 group-title="🎬电影轮播",王晶频道
+http://cfss.cc/cdn/huya/11602058.flv
+#EXTINF:-1 group-title="🎬电影轮播",沈腾频道
+http://cfss.cc/cdn/huya/11601968.flv
+#EXTINF:-1 group-title="🎬电影轮播",黄渤频道
+http://cfss.cc/cdn/huya/11352876.flv
+#EXTINF:-1 group-title="🎬电影轮播",吴京频道
+http://cfss.cc/cdn/huya/11602041.flv
+#EXTINF:-1 group-title="🎬电影轮播",强森频道
+http://cfss.cc/cdn/huya/21059581.flv
+#EXTINF:-1 group-title="🎬电影轮播",玄幻频道
+http://cfss.cc/cdn/huya/11342414.flv
+#EXTINF:-1 group-title="🎬电影轮播",喜剧频道
+http://cfss.cc/cdn/huya/11352877.flv
+#EXTINF:-1 group-title="🎬电影轮播",港片频道
+http://cfss.cc/cdn/huya/11602043.flv
+#EXTINF:-1 group-title="🎬电影轮播",国产频道
+http://cfss.cc/cdn/huya/11352973.flv
+#EXTINF:-1 group-title="🎬电影轮播",漫威频道
+http://cfss.cc/cdn/huya/11602034.flv
+#EXTINF:-1 group-title="🎬电影轮播",宇宙频道
+http://cfss.cc/cdn/huya/11342428.flv
+#EXTINF:-1 group-title="🎬电影轮播",怪兽频道
+http://cfss.cc/cdn/huya/21059577.flv
+#EXTINF:-1 group-title="🎬电影轮播",武侠频道
+http://cfss.cc/cdn/huya/11342427.flv
+#EXTINF:-1 group-title="🎬电影轮播",警匪频道
+http://cfss.cc/cdn/huya/11352886.flv
+#EXTINF:-1 group-title="🎬电影轮播",罪犯频道
+http://cfss.cc/cdn/huya/11352962.flv
+#EXTINF:-1 group-title="🎬电影轮播",枪战频道
+http://cfss.cc/cdn/huya/21059579.flv
+#EXTINF:-1 group-title="🎬电影轮播",盗墓频道
+http://cfss.cc/cdn/huya/21059552.flv
+#EXTINF:-1 group-title="🎬电影轮播",海盗频道
+http://cfss.cc/cdn/huya/21059595.flv
+#EXTINF:-1 group-title="🎬电影轮播",推荐频道
+http://cfss.cc/cdn/huya/11602041.flv
+#EXTINF:-1 group-title="🎬电影轮播",救援频道
+http://cfss.cc/cdn/huya/21059594.flv
+#EXTINF:-1 group-title="🎬电影轮播",谍战频道
+http://cfss.cc/cdn/huya/21059585.flv
+#EXTINF:-1 group-title="🎬电影轮播",战争频道
+http://cfss.cc/cdn/huya/21059592.flv
+#EXTINF:-1 group-title="🎬电影轮播",小鬼头播频道
+http://cfss.cc/cdn/huya/11352963.flv
+#EXTINF:-1 group-title="🎬电影轮播",陈翔六点频道
+http://cfss.cc/cdn/huya/11274154.flv
+#EXTINF:-1 group-title="🎬电影轮播",喜剧专场频道
+http://cfss.cc/cdn/huya/11602044.flv
+#EXTINF:-1 group-title="🎬电影轮播",高分动作频道
+http://cfss.cc/cdn/huya/11352884.flv
+#EXTINF:-1 group-title="🎬电影轮播",不挤影院频道
+http://cfss.cc/cdn/huya/11352897.flv
+#EXTINF:-1 group-title="🎬电影轮播",黑帮斗争频道
+http://cfss.cc/cdn/huya/11342419.flv
+#EXTINF:-1 group-title="🎬电影轮播",女神系列频道
+http://cfss.cc/cdn/huya/11336571.flv
+#EXTINF:-1 group-title="🎬电影轮播",经典女神频道
+http://cfss.cc/cdn/huya/11352909.flv
+#EXTINF:-1 group-title="🎬电影轮播",许氏三杰频道
+http://cfss.cc/cdn/huya/11602033.flv
+#EXTINF:-1 group-title="🎬电影轮播",经典港片频道
+http://cfss.cc/cdn/huya/11352965.flv
+#EXTINF:-1 group-title="🎬电影轮播",镖行天下频道
+http://cfss.cc/cdn/huya/11352969.flv
+#EXTINF:-1 group-title="🎬电影轮播",蘑菇影厅频道
+http://cfss.cc/cdn/huya/11601981.flv
+#EXTINF:-1 group-title="🎬电影轮播",搞笑恐怖频道
+http://cfss.cc/cdn/huya/11601960.flv
+#EXTINF:-1 group-title="🎬电影轮播",死神来了频道
+http://cfss.cc/cdn/huya/11352903.flv
+#EXTINF:-1 group-title="🎬电影轮播",超异能族频道
+http://cfss.cc/cdn/huya/21059586.flv
+#EXTINF:-1 group-title="🎬电影轮播",搞笑喜剧频道
+http://cfss.cc/cdn/huya/11342423.flv
+#EXTINF:-1 group-title="🎬电影轮播",欢笑影院频道
+http://cfss.cc/cdn/huya/11352894.flv
+#EXTINF:-1 group-title="🎬电影轮播",国产悬疑频道
+http://cfss.cc/cdn/huya/11342395.flv
+#EXTINF:-1 group-title="🎬电影轮播",快意江湖频道
+http://cfss.cc/cdn/huya/11342435.flv
+#EXTINF:-1 group-title="🎬电影轮播",喜乐影院频道
+http://cfss.cc/cdn/huya/21059580.flv
+#EXTINF:-1 group-title="🎬电影轮播",怪兽系列频道
+http://cfss.cc/cdn/huya/21059554.flv
+#EXTINF:-1 group-title="🎬电影轮播",杰森斯坦频道
+http://cfss.cc/cdn/huya/21059588.flv
+#EXTINF:-1 group-title="📽️电视剧场",亮剑电视轮播
+http://cfss.cc/cdn/huya/30080238.flv
+#EXTINF:-1 group-title="📽️电视剧场",雪豹电视轮播
+http://cfss.cc/cdn/huya/29580970.flv
+#EXTINF:-1 group-title="📽️电视剧场",寻秦记播频道
+http://cfss.cc/cdn/huya/29465848.flv
+#EXTINF:-1 group-title="📽️电视剧场",寻秦记播频道
+http://cfss.cc/cdn/huya/29633850.flv
+#EXTINF:-1 group-title="📽️电视剧场",西游记播频道
+http://cfss.cc/cdn/huya/29465859.flv
+#EXTINF:-1 group-title="📽️电视剧场",楚汉骄雄频道
+http://cfss.cc/cdn/huya/29465854.flv
+#EXTINF:-1 group-title="📽️电视剧场",陀枪师姐频道
+http://cfss.cc/cdn/huya/29465857.flv
+#EXTINF:-1 group-title="📽️电视剧场",法证先锋频道
+http://cfss.cc/cdn/huya/29465861.flv
+#EXTINF:-1 group-title="📽️电视剧场",刑事侦缉频道
+http://cfss.cc/cdn/huya/29465856.flv
+#EXTINF:-1 group-title="📽️电视剧场",笑看风云频道
+http://cfss.cc/cdn/huya/29465858.flv
+#EXTINF:-1 group-title="📽️电视剧场",大唐双龙频道
+http://cfss.cc/cdn/huya/29465850.flv
+#EXTINF:-1 group-title="📽️电视剧场",洗冤录播频道
+http://cfss.cc/cdn/huya/29465851.flv
+#EXTINF:-1 group-title="📽️电视剧场",金枝欲孽频道
+http://cfss.cc/cdn/huya/29465847.flv
+#EXTINF:-1 group-title="📽️电视剧场",野蛮奶奶频道
+http://cfss.cc/cdn/huya/23863796.flv
+#EXTINF:-1 group-title="📽️电视剧场",创世纪播频道
+http://cfss.cc/cdn/huya/29465852.flv
+#EXTINF:-1 group-title="📽️电视剧场",封神榜播频道
+http://cfss.cc/cdn/huya/29465849.flv
+#EXTINF:-1 group-title="📽️电视剧场",神雕侠侣频道
+http://cfss.cc/cdn/huya/30454429.flv
+#EXTINF:-1 group-title="📽️电视剧场",妙手仁心频道
+http://cfss.cc/cdn/huya/29465853.flv
+#EXTINF:-1 group-title="📽️电视剧场",活佛济公频道
+http://cfss.cc/cdn/huya/23903123.flv
+#EXTINF:-1 group-title="📽️电视剧场",倚天屠龙频道
+http://cfss.cc/cdn/huya/27834853.flv
+#EXTINF:-1 group-title="📽️电视剧场",鹿鼎记98频道
+http://cfss.cc/cdn/huya/26355806.flv
+#EXTINF:-1 group-title="📽️电视剧场",小李飞刀频道
+http://cfss.cc/cdn/huya/11342417.flv
+#EXTINF:-1 group-title="📽️电视剧场",水月洞天频道
+http://cfss.cc/cdn/huya/21059567.flv
+#EXTINF:-1 group-title="📽️电视剧场",绝代双娇频道
+http://cfss.cc/cdn/huya/29465867.flv
+#EXTINF:-1 group-title="📽️电视剧场",风云雄霸频道
+http://cfss.cc/cdn/huya/21059612.flv
+#EXTINF:-1 group-title="📽️电视剧场",如懿传播频道
+http://cfss.cc/cdn/huya/29465868.flv
+#EXTINF:-1 group-title="📽️电视剧场",芈月传播频道
+http://cfss.cc/cdn/huya/11352975.flv
+#EXTINF:-1 group-title="📽️电视剧场",延禧攻略频道
+http://cfss.cc/cdn/huya/26355864.flv
+#EXTINF:-1 group-title="📽️电视剧场",王子青蛙频道
+http://cfss.cc/cdn/huya/11601964.flv
+#EXTINF:-1 group-title="📽️电视剧场",永夜星河频道
+http://cfss.cc/cdn/huya/23734169.flv
+#EXTINF:-1 group-title="📽️电视剧场",玫瑰故事频道
+http://cfss.cc/cdn/huya/23865142.flv
+#EXTINF:-1 group-title="📽️电视剧场",漫长季节频道
+http://cfss.cc/cdn/huya/11342393.flv
+#EXTINF:-1 group-title="📽️电视剧场",梦华录播频道
+http://cfss.cc/cdn/huya/11336590.flv
+#EXTINF:-1 group-title="📽️电视剧场",乌龙院闯频道
+http://cfss.cc/cdn/huya/26355767.flv
+#EXTINF:-1 group-title="📽️电视剧场",新楚留香频道
+http://cfss.cc/cdn/huya/26355848.flv
+#EXTINF:-1 group-title="📽️电视剧场",新楚留香频道
+http://cfss.cc/cdn/huya/23863804.flv
+#EXTINF:-1 group-title="📽️电视剧场",无心法师频道
+http://cfss.cc/cdn/huya/30080233.flv
+#EXTINF:-1 group-title="📽️电视剧场",征服频道
+http://cfss.cc/cdn/huya/30311494.flv
+#EXTINF:-1 group-title="📽️电视剧场",蜡笔小新频道
+http://cfss.cc/cdn/huya/30299353.flv
+#EXTINF:-1 group-title="📽️电视剧场",海绵宝宝频道
+http://cfss.cc/cdn/huya/11352919.flv
+#EXTINF:-1 group-title="📽️电视剧场",龙珠频道
+http://cfss.cc/cdn/huya/10279885.flv
+#EXTINF:-1 group-title="📽️电视剧场",叮当全集频道
+http://cfss.cc/cdn/huya/11601963.flv
+#EXTINF:-1 group-title="📽️电视剧场",樱桃小丸频道
+http://cfss.cc/cdn/huya/11342394.flv
+#EXTINF:-1 group-title="📽️电视剧场",猫和老鼠频道
+http://cfss.cc/cdn/huya/11352879.flv
+#EXTINF:-1 group-title="📽️电视剧场",精绝古城频道
+http://cfss.cc/cdn/huya/11352871.flv
+#EXTINF:-1 group-title="📽️电视剧场",怒晴湘西频道
+http://cfss.cc/cdn/huya/11602075.flv
+#EXTINF:-1 group-title="📽️电视剧场",龙岭迷窟频道
+http://cfss.cc/cdn/huya/29465863.flv
+#EXTINF:-1 group-title="📽️电视剧场",云南虫谷频道
+http://cfss.cc/cdn/huya/11352898.flv
+#EXTINF:-1 group-title="📽️电视剧场",JJ斗地主频道
+http://cfss.cc/cdn/huya/14079954.flv
+#EXTINF:-1 group-title="📽️电视剧场",亮剑频道
+http://cfss.cc/cdn/huya/30080238.flv
+#EXTINF:-1 group-title="📽️电视剧场",民兵葛二频道
+http://cfss.cc/cdn/huya/11602072.flv
+#EXTINF:-1 group-title="📽️电视剧场",我的团长频道
+http://cfss.cc/cdn/huya/11352910.flv
+#EXTINF:-1 group-title="📽️电视剧场",铁道游击频道
+http://cfss.cc/cdn/huya/11352936.flv
+#EXTINF:-1 group-title="📽️电视剧场",康熙微服频道
+http://cfss.cc/cdn/huya/11342418.flv
+#EXTINF:-1 group-title="📽️电视剧场",御赐仵作频道
+http://cfss.cc/cdn/huya/11352948.flv
+#EXTINF:-1 group-title="📽️电视剧场",新水浒传频道
+http://cfss.cc/cdn/huya/11342384.flv
+#EXTINF:-1 group-title="📽️电视剧场",开端频道
+http://cfss.cc/cdn/huya/11342397.flv
+#EXTINF:-1 group-title="📽️电视剧场",神探狄仁频道
+http://cfss.cc/cdn/huya/11352958.flv
+#EXTINF:-1 group-title="📽️电视剧场",三国演义频道
+http://cfss.cc/cdn/huya/11602081.flv
+#EXTINF:-1 group-title="📽️电视剧场",新三国演频道
+http://cfss.cc/cdn/huya/11352944.flv
+#EXTINF:-1 group-title="📽️电视剧场",家有儿女频道
+http://cfss.cc/cdn/huya/29774370.flv
+#EXTINF:-1 group-title="📽️电视剧场",全职高手频道
+http://cfss.cc/cdn/huya/11352901.flv
+#EXTINF:-1 group-title="📽️电视剧场",炊事班的频道
+http://cfss.cc/cdn/huya/19524135.flv
+#EXTINF:-1 group-title="📽️电视剧场",医馆笑传频道
+http://cfss.cc/cdn/huya/11352891.flv
+#EXTINF:-1 group-title="📽️电视剧场",杨光生活频道
+http://cfss.cc/cdn/huya/11602085.flv
+#EXTINF:-1 group-title="📽️电视剧场",陈情令播频道
+http://cfss.cc/cdn/huya/29465862.flv
+#EXTINF:-1 group-title="📽️电视剧场",神医喜来频道
+http://cfss.cc/cdn/huya/11601978.flv
+#EXTINF:-1 group-title="📽️电视剧场",大宋提刑频道
+http://cfss.cc/cdn/huya/26355856.flv
+#EXTINF:-1 group-title="📽️电视剧场",鹊刀门传频道
+http://cfss.cc/cdn/huya/29805872.flv
+#EXTINF:-1 group-title="📽️电视剧场",白鹿原播频道
+http://cfss.cc/cdn/huya/11342416.flv
+#EXTINF:-1 group-title="📽️电视剧场",长相思播频道
+http://cfss.cc/cdn/huya/11336593.flv
+#EXTINF:-1 group-title="📽️电视剧场",你是我的频道
+http://cfss.cc/cdn/huya/11352920.flv
+#EXTINF:-1 group-title="📽️电视剧场",一代枭雄频道
+http://cfss.cc/cdn/huya/11342398.flv
+#EXTINF:-1 group-title="📽️电视剧场",庆余年播频道
+http://cfss.cc/cdn/huya/11352960.flv
+#EXTINF:-1 group-title="📽️电视剧场",镖行天下频道
+http://cfss.cc/cdn/huya/11352969.flv
+#EXTINF:-1 group-title="📽️电视剧场",雪中悍刀频道
+http://cfss.cc/cdn/huya/11336592.flv
+#EXTINF:-1 group-title="📽️电视剧场",星汉灿烂频道
+http://cfss.cc/cdn/huya/11336591.flv
+#EXTINF:-1 group-title="📽️电视剧场",将夜频道
+http://cfss.cc/cdn/huya/11352885.flv
+#EXTINF:-1 group-title="📽️电视剧场",父母爱情频道
+http://cfss.cc/cdn/huya/11602071.flv
+#EXTINF:-1 group-title="📽️电视剧场",地下交通频道
+http://cfss.cc/cdn/huya/11342433.flv
+#EXTINF:-1 group-title="📽️电视剧场",邻里一家频道
+http://cfss.cc/cdn/huya/11342426.flv
+#EXTINF:-1 group-title="📽️电视剧场",雍正王朝频道
+http://cfss.cc/cdn/huya/11342439.flv
+#EXTINF:-1 group-title="📽️电视剧场",士兵突击频道
+http://cfss.cc/cdn/huya/11342430.flv
+#EXTINF:-1 group-title="📽️电视剧场",电视剧一频道
+http://cfss.cc/cdn/huya/29465862.flv
+#EXTINF:-1 group-title="📽️电视剧场",电视剧二频道
+http://cfss.cc/cdn/huya/11336591.flv
+#EXTINF:-1 group-title="📽️电视剧场",电视剧三频道
+http://cfss.cc/cdn/huya/21059563.flv
+#EXTINF:-1 group-title="📽️电视剧场",电视剧四频道
+http://cfss.cc/cdn/huya/26355783.flv
+#EXTINF:-1 group-title="📽️电视剧场",电视剧五频道
+http://cfss.cc/cdn/huya/11352912.flv
+#EXTINF:-1 group-title="📽️电视剧场",电视剧六频道
+http://cfss.cc/cdn/huya/11352936.flv
+#EXTINF:-1 group-title="📽️电视剧场",电视剧八频道
+http://cfss.cc/cdn/huya/26355775.flv
+#EXTINF:-1 group-title="📽️电视剧场",电视剧九频道
+http://cfss.cc/cdn/huya/21059594.flv
+#EXTINF:-1 group-title="📽️电视剧场",电视剧十频道
+http://cfss.cc/cdn/huya/11336592.flv
+#EXTINF:-1 group-title="📽️电视剧场",电视剧十一道
+http://cfss.cc/cdn/huya/11602088.flv
+#EXTINF:-1 group-title="📽️电视剧场",雪中悍刀行剧
+http://cfss.cc/cdn/huya/11336592.flv
+#EXTINF:-1 group-title="📽️电视剧场",庆余年一轮播
+http://cfss.cc/cdn/huya/11352960.flv
+#EXTINF:-1 group-title="📽️电视剧场",庆余年二轮播
+http://cfss.cc/cdn/huya/23740156.flv
+#EXTINF:-1 group-title="📽️电视剧场",传闻中的芊芊
+http://cfss.cc/cdn/huya/21059608.flv
+#EXTINF:-1 group-title="📽️电视剧场",如懿传电视剧
+http://cfss.cc/cdn/huya/29465868.flv
+#EXTINF:-1 group-title="📽️电视剧场",芈月传电视剧
+http://cfss.cc/cdn/huya/11352975.flv
+#EXTINF:-1 group-title="📽️电视剧场",延禧攻略轮播
+http://cfss.cc/cdn/huya/26355864.flv
+#EXTINF:-1 group-title="📽️电视剧场",与凤行电视剧
+http://cfss.cc/cdn/huya/26355866.flv
+#EXTINF:-1 group-title="📽️电视剧场",柳舟记电视剧
+http://cfss.cc/cdn/huya/23860039.flv
+#EXTINF:-1 group-title="📽️电视剧场",开端电视轮播
+http://cfss.cc/cdn/huya/11342397.flv
+#EXTINF:-1 group-title="📽️电视剧场",科幻梦工场播
+http://cfss.cc/cdn/huya/15152155.flv
+#EXTINF:-1 group-title="📽️电视剧场",脱口秀大会肆
+http://cfss.cc/cdn/huya/30080243.flv
+#EXTINF:-1 group-title="📽️电视剧场",脱口秀大会伍
+http://cfss.cc/cdn/huya/11352875.flv
+#EXTINF:-1 group-title="📽️电视剧场",传闻中的芊芊
+http://cfss.cc/cdn/huya/21059608.flv
+#EXTINF:-1 group-title="📽️电视剧场",如懿传电视剧
+http://cfss.cc/cdn/huya/29465868.flv
+#EXTINF:-1 group-title="📽️电视剧场",芈月传电视剧
+http://cfss.cc/cdn/huya/11352975.flv
+#EXTINF:-1 group-title="📽️电视剧场",延禧攻略轮播
+http://cfss.cc/cdn/huya/26355864.flv
+#EXTINF:-1 group-title="📽️电视剧场",与凤行电视剧
+http://cfss.cc/cdn/huya/26355866.flv
+#EXTINF:-1 group-title="📽️电视剧场",柳舟记电视剧
+http://cfss.cc/cdn/huya/23860039.flv
+#EXTINF:-1 group-title="📽️电视剧场",开端电视轮播
+http://cfss.cc/cdn/huya/11342397.flv
+#EXTINF:-1 group-title="📽️电视剧场",我爱男保姆播
+http://cfss.cc/cdn/huya/29581262.flv
+#EXTINF:-1 group-title="📽️电视剧场",渗透电视轮播
+http://cfss.cc/cdn/huya/30080244.flv
+#EXTINF:-1 group-title="📽️电视剧场",亮剑电视轮播
+http://cfss.cc/cdn/huya/30080238.flv
+#EXTINF:-1 group-title="📽️电视剧场",雪中悍刀行剧
+http://cfss.cc/cdn/huya/11336592.flv
+#EXTINF:-1 group-title="📽️电视剧场",庆余年一轮播
+http://cfss.cc/cdn/huya/11352960.flv
+#EXTINF:-1 group-title="📽️电视剧场",科幻梦工场播
+http://cfss.cc/cdn/huya/15152155.flv
+#EXTINF:-1 group-title="📽️电视剧场",脱口秀大会肆
+http://cfss.cc/cdn/huya/30080243.flv
+#EXTINF:-1 group-title="📽️电视剧场",脱口秀大会伍
+http://cfss.cc/cdn/huya/11352875.flv
+#EXTINF:-1 group-title="📽️电视剧场",探案剧专区
+http://cfss.cc/cdn/huya/20969144.flv
+#EXTINF:-1 group-title="📽️电视剧场",都市剧专区
+http://cfss.cc/cdn/huya/29982666.flv
+#EXTINF:-1 group-title="📽️电视剧场",刑侦剧专区
+http://cfss.cc/cdn/huya/20969130.flv
+#EXTINF:-1 group-title="📽️电视剧场",经典剧专区
+http://cfss.cc/cdn/huya/11602081.flv
+#EXTINF:-1 group-title="📽️电视剧场",怀旧剧专区
+http://cfss.cc/cdn/huya/30080241.flv
+#EXTINF:-1 group-title="📽️电视剧场",僵尸剧专区
+http://cfss.cc/cdn/huya/23865148.flv
+#EXTINF:-1 group-title="📽️电视剧场",抗战剧专区
+http://cfss.cc/cdn/huya/30080238.flv
+#EXTINF:-1 group-title="📽️电视剧场",台湾剧专区
+http://cfss.cc/cdn/huya/11342436.flv
+#EXTINF:-1 group-title="📽️电视剧场",韩国剧专区
+http://cfss.cc/cdn/huya/23863787.flv
+#EXTINF:-1 group-title="📽️电视剧场",美国剧专区
+http://cfss.cc/cdn/huya/30080138.flv
+#EXTINF:-1 group-title="📽️电视剧场",英国剧专区
+http://cfss.cc/cdn/huya/29982659.flv
+#EXTINF:-1 group-title="📽️电视剧场",校园剧专区
+http://cfss.cc/cdn/huya/30080228.flv
+#EXTINF:-1 group-title="📽️电视剧场",谍战剧专区
+http://cfss.cc/cdn/huya/30080225.flv
+#EXTINF:-1 group-title="📽️电视剧场",古装剧专区
+http://cfss.cc/cdn/huya/24314158.flv
+#EXTINF:-1 group-title="📽️电视剧场",乡村剧专区
+http://cfss.cc/cdn/huya/30080255.flv
+#EXTINF:-1 group-title="📽️电视剧场",偶像剧专区
+http://cfss.cc/cdn/huya/11601964.flv
+#EXTINF:-1 group-title="📽️电视剧场",爱情剧专区
+http://cfss.cc/cdn/huya/29982671.flv
+#EXTINF:-1 group-title="📽️电视剧场",搞笑剧专区
+http://cfss.cc/cdn/huya/21059634.flv
+#EXTINF:-1 group-title="📽️电视剧场",武侠剧专区
+http://cfss.cc/cdn/huya/20985816.flv
+#EXTINF:-1 group-title="📽️电视剧场",穿越剧专区
+http://cfss.cc/cdn/huya/26355857.flv
+#EXTINF:-1 group-title="📽️电视剧场",年代剧专区
+http://cfss.cc/cdn/huya/20969095.flv
+#EXTINF:-1 group-title="🎎动漫直播",名侦探柯南
+http://cfss.cc/cdn/huya/30080236.flv
+#EXTINF:-1 group-title="🎎动漫直播",火影忍者
+http://cfss.cc/cdn/huya/29465866.flv
+#EXTINF:-1 group-title="🎎动漫直播",海贼王
+http://cfss.cc/cdn/huya/29982634.flv
+#EXTINF:-1 group-title="🎎动漫直播",精灵宝可梦
+http://cfss.cc/cdn/huya/23749096.flv
+#EXTINF:-1 group-title="🎎动漫直播",神奇宝贝
+http://cfss.cc/cdn/huya/21241784.flv
+#EXTINF:-1 group-title="🎎动漫直播",数码宝贝
+http://cfss.cc/cdn/huya/29941782.flv
+#EXTINF:-1 group-title="🎎动漫直播",宫崎骏
+http://cfss.cc/cdn/huya/21059614.flv
+#EXTINF:-1 group-title="🎎动漫直播",钢之炼金术师
+http://cfss.cc/cdn/huya/20985859.flv
+#EXTINF:-1 group-title="🎎动漫直播",黑子的篮球
+http://cfss.cc/cdn/huya/30080253.flv
+#EXTINF:-1 group-title="🎎动漫直播",瑞克与莫蒂
+http://cfss.cc/cdn/huya/29982655.flv
+#EXTINF:-1 group-title="🎎动漫直播",星辰变
+http://cfss.cc/cdn/huya/24514506.flv
+#EXTINF:-1 group-title="🎎动漫直播",飞天小女警
+http://cfss.cc/cdn/huya/11601958.flv
+#EXTINF:-1 group-title="🎎动漫直播",蜡笔小新
+http://cfss.cc/cdn/huya/11352970.flv
+#EXTINF:-1 group-title="🎎动漫直播",樱桃小丸子
+http://cfss.cc/cdn/huya/11342394.flv
+#EXTINF:-1 group-title="🎎动漫直播",猫和老鼠
+http://cfss.cc/cdn/huya/11352879.flv
+#EXTINF:-1 group-title="🎎动漫直播",七龙珠
+http://cfss.cc/cdn/huya/11601966.flv
+#EXTINF:-1 group-title="🎎动漫直播",海绵宝宝
+http://cfss.cc/cdn/huya/11352919.flv
+#EXTINF:-1 group-title="🎎动漫直播",魔法少女
+http://cfss.cc/cdn/huya/21059587.flv
+#EXTINF:-1 group-title="🎎动漫直播",全职猎人
+http://cfss.cc/cdn/huya/30080254.flv
+#EXTINF:-1 group-title="🎎动漫直播",四驱兄弟
+http://cfss.cc/cdn/huya/11352922.flv
+#EXTINF:-1 group-title="🎎动漫直播",一人之上
+http://cfss.cc/cdn/huya/11602065.flv
+#EXTINF:-1 group-title="🎎动漫直播",头文字D
+http://cfss.cc/cdn/huya/11352889.flv
+#EXTINF:-1 group-title="🎎动漫直播",网球王子
+http://cfss.cc/cdn/huya/11352882.flv
+#EXTINF:-1 group-title="🎎动漫直播",玩具总动员
+http://cfss.cc/cdn/huya/30080256.flv
+#EXTINF:-1 group-title="🎎动漫直播",通灵王
+http://cfss.cc/cdn/huya/20969112.flv
+#EXTINF:-1 group-title="🎎动漫直播",游戏王
+http://cfss.cc/cdn/huya/20985856.flv
+#EXTINF:-1 group-title="🎎动漫直播",男子高中生的日常
+http://cfss.cc/cdn/huya/20985858.flv
+#EXTINF:-1 group-title="🎎动漫直播",元气少女缘结神
+http://cfss.cc/cdn/huya/11352967.flv
+#EXTINF:-1 group-title="🎎动漫直播",尸兄
+http://cfss.cc/cdn/huya/26355846.flv
+#EXTINF:-1 group-title="🎎动漫直播",大头儿子小头爸爸
+http://cfss.cc/cdn/huya/20969114.flv
+#EXTINF:-1 group-title="🎎动漫直播",哪吒传奇
+http://cfss.cc/cdn/huya/26355782.flv
+#EXTINF:-1 group-title="🎎动漫直播",龙族
+http://cfss.cc/cdn/huya/23865086.flv
+#EXTINF:-1 group-title="🎎动漫直播",罗小黑战记
+http://cfss.cc/cdn/huya/24314159.flv
+#EXTINF:-1 group-title="🎎动漫直播",圣斗士星矢
+http://cfss.cc/cdn/huya/10396612.flv
+#EXTINF:-1 group-title="🎎动漫直播",葫芦兄弟
+http://cfss.cc/cdn/huya/20985834.flv
+#EXTINF:-1 group-title="🎎动漫直播",咒术回战
+http://cfss.cc/cdn/huya/21059561.flv
+#EXTINF:-1 group-title="🎎动漫直播",反叛的鲁路修
+http://cfss.cc/cdn/huya/20969113.flv
+#EXTINF:-1 group-title="🎎动漫直播",新世纪福音战士
+http://cfss.cc/cdn/huya/20985862.flv
+#EXTINF:-1 group-title="🎎动漫直播",足球小将
+http://cfss.cc/cdn/huya/25725150.flv
+#EXTINF:-1 group-title="🎎动漫直播",轻羽飞扬
+http://cfss.cc/cdn/huya/30805998.flv
+#EXTINF:-1 group-title="🎎动漫直播",虫师
+http://cfss.cc/cdn/huya/21241791.flv
+#EXTINF:-1 group-title="🎎动漫直播",魔神英雄传
+http://cfss.cc/cdn/huya/21241839.flv
+#EXTINF:-1 group-title="🎎动漫直播",埋堆堆直播1
+http://cfss.cc/cdn/huya/23734246.flv
+#EXTINF:-1 group-title="🎎动漫直播",埋堆堆直播2
+http://cfss.cc/cdn/huya/23734256.flv
+#EXTINF:-1 group-title="🎎动漫直播",国产动漫系列
+http://cfss.cc/cdn/huya/11352869.flv
+#EXTINF:-1 group-title="📢解说直播",阿斗归来了
+http://cfss.cc/cdn/huya/13303478.flv
+#EXTINF:-1 group-title="📢解说直播",芮橙说剧
+http://cfss.cc/cdn/huya/30287258.flv
+#EXTINF:-1 group-title="📢解说直播",扁豆看电影
+http://cfss.cc/cdn/huya/16028551.flv
+#EXTINF:-1 group-title="📢解说直播",君陌观影
+http://cfss.cc/cdn/huya/29420446.flv
+#EXTINF:-1 group-title="📢解说直播",电影狂人A
+http://cfss.cc/cdn/huya/18715610.flv
+#EXTINF:-1 group-title="📢解说直播",救赎电影
+http://cfss.cc/cdn/huya/29833341.flv
+#EXTINF:-1 group-title="📢解说直播",力哥影视
+http://cfss.cc/cdn/huya/23419131.flv
+#EXTINF:-1 group-title="📢解说直播",小丑讲电影
+http://cfss.cc/cdn/huya/16857432.flv
+#EXTINF:-1 group-title="📢解说直播",吾聊电影
+http://cfss.cc/cdn/huya/16424416.flv
+#EXTINF:-1 group-title="📢解说直播",良少聊漫威
+http://cfss.cc/cdn/huya/25523725.flv
+#EXTINF:-1 group-title="📢解说直播",老巴电影
+http://cfss.cc/cdn/huya/29340502.flv
+#EXTINF:-1 group-title="📢解说直播",电影最TOP
+http://cfss.cc/cdn/huya/11774959.flv
+#EXTINF:-1 group-title="📢解说直播",影小渔
+http://cfss.cc/cdn/huya/30296971.flv
+#EXTINF:-1 group-title="📢解说直播",大象放映室
+http://cfss.cc/cdn/huya/21277391.flv
+#EXTINF:-1 group-title="📢解说直播",阿良说美剧
+http://cfss.cc/cdn/huya/20488841.flv
+#EXTINF:-1 group-title="📢解说直播",止戈电影
+http://cfss.cc/cdn/huya/19863777.flv
+#EXTINF:-1 group-title="📢解说直播",小丑电影
+http://cfss.cc/cdn/huya/29869799.flv
+#EXTINF:-1 group-title="🎧音乐直播",24小时点歌台
+http://cfss.cc/cdn/huya/25261191.flv
+#EXTINF:-1 group-title="🎧音乐直播",助眠音乐专场
+http://cfss.cc/cdn/huya/21241811.flv
+#EXTINF:-1 group-title="🎧音乐直播",DJ专场
+http://cfss.cc/cdn/huya/20432228.flv
+#EXTINF:-1 group-title="🎧音乐直播",吉他专场
+http://cfss.cc/cdn/huya/21241765.flv
+#EXTINF:-1 group-title="🎧音乐直播",24×7音乐
+http://cfss.cc/cdn/huya/30483433.flv
+#EXTINF:-1 group-title="🎧音乐直播",轻音乐专场
+http://cfss.cc/cdn/huya/26947138.flv
+#EXTINF:-1 group-title="📽️综艺直播",演员请就位专场
+http://cfss.cc/cdn/huya/23746691.flv
+#EXTINF:-1 group-title="📽️综艺直播",脱口秀大会专场
+http://cfss.cc/cdn/huya/11352875.flv
+#EXTINF:-1 group-title="📽️综艺直播",幸福三重奏专场
+http://cfss.cc/cdn/huya/29982647.flv
+#EXTINF:-1 group-title="📽️综艺直播",中国好声音专场
+http://cfss.cc/cdn/huya/23746691.flv
+#EXTINF:-1 group-title="🔞成人🔞",惊艳台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
+#EXTINF:-1 group-title="🔞成人🔞",潘多啦
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
+#EXTINF:-1 group-title="🔞成人🔞",彩虹台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
+#EXTINF:-1 group-title="🔞成人🔞",松视一台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
+#EXTINF:-1 group-title="🔞成人🔞",松视二台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
+#EXTINF:-1 group-title="🔞成人🔞",松视三台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
+#EXTINF:-1 group-title="🔞成人🔞",香蕉台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
