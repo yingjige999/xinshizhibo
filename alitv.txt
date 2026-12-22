@@ -1,0 +1,566 @@
+CCTV-1 综合 - 央视频[私有协议],yspweb://cctv1
+CCTV-1 综合 - 央视网[私有协议],cctv://cctv1
+CCTV-1 综合 - 央视频备用[私有协议],ysp://cctv1
+CCTV-1 综合 - 高清1080P,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+CCTV-1 综合 - 官方CDN,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv1_1_720P/playlist.m3u8?wsApp=HLS
+CCTV-1 综合 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv1
+CCTV-2 财经 - 央视频[私有协议],yspweb://cctv2
+CCTV-2 财经 - 央视频备用[私有协议],ysp://cctv2
+CCTV-2 财经 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+CCTV-2 财经 - 官方CDN,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8?BR=td
+CCTV-2 财经 - 央视网[私有协议],cctv://cctv2
+CCTV-2 财经 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv2
+CCTV-3 综艺 - 央视频[私有协议],yspweb://cctv3
+CCTV-3 综艺 - 央视频备用[私有协议],ysp://cctv3
+CCTV-3 综艺 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+CCTV-3 综艺 - 官方CDN,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv3_1/index.m3u8?BR=td
+CCTV-3 综艺 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv3
+CCTV-4 中文国际 - 央视频[私有协议],yspweb://cctv4
+CCTV-4 中文国际 - 央视频备用[私有协议],ysp://cctv4
+CCTV-4 中文国际 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+CCTV-4 中文国际 - 官方CDN,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv4_1/index.m3u8?BR=td
+CCTV-4 中文国际 - 央视网[私有协议],cctv://cctv4
+CCTV-4 中文国际 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv4
+CCTV-5 体育 - 央视频[私有协议],yspweb://cctv5
+CCTV-5 体育 - 央视频备用[私有协议],ysp://cctv5
+CCTV-5 体育 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+CCTV-5 体育 - 官方CDN,https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5_1/index.m3u8?BR=td
+CCTV-5 体育 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv5
+CCTV-6 电影 - 央视频[私有协议],yspweb://cctv6
+CCTV-6 电影 - 央视频备用[私有协议],ysp://cctv6
+CCTV-6 电影 - 央视频标清[私有协议],yspweb://?cnlid=2030868901&livepid=600001802
+CCTV-6 电影 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+CCTV-6 电影 - 官方CDN,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?BR=td
+CCTV-6 电影 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv6
+CCTV-7 国防军事 - 央视频[私有协议],yspweb://cctv7
+CCTV-7 国防军事 - 央视频备用[私有协议],ysp://cctv7
+CCTV-7 国防军事 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+CCTV-7 国防军事 - 官方CDN,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv7_1_td.m3u8
+CCTV-7 国防军事 - 央视网[私有协议],cctv://cctv7
+CCTV-7 国防军事 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv7
+CCTV-8 电视剧 - 央视频[私有协议],yspweb://cctv8
+CCTV-8 电视剧 - 央视频备用[私有协议],ysp://cctv8
+CCTV-8 电视剧 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+CCTV-8 电视剧 - 官方CDN,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?BR=td
+CCTV-8 电视剧 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv8
+CCTV-9 纪录 - 央视频[私有协议],yspweb://cctv9
+CCTV-9 纪录 - 央视频备用[私有协议],ysp://cctv9
+CCTV-9 纪录 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+CCTV-9 纪录 - 官方CDN,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv9_1_td.m3u8
+CCTV-9 纪录 - 央视网[私有协议],cctv://cctv9
+CCTV-9 纪录 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv9
+CCTV-10 科教 - 央视网[私有协议],cctv://cctv10
+CCTV-10 科教 - 官方CDN,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8?BR=td
+CCTV-10 科教 - 央视频[私有协议],yspweb://cctv10
+CCTV-10 科教 - 央视频备用[私有协议],ysp://cctv10
+CCTV-10 科教 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+CCTV-10 科教 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv10
+CCTV-11 戏曲 - 央视频[私有协议],yspweb://cctv11
+CCTV-11 戏曲 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+CCTV-11 戏曲 - 官方CDN,https://ldocctvwbcdcnc.v.wscdns.com/ldocctvwbcd/cdrmldcctv11_1_720P/playlist.m3u8?wsApp=HLS
+CCTV-11 戏曲 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv11
+CCTV-12 社会与法 - 央视频[私有协议],yspweb://cctv12
+CCTV-12 社会与法 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+CCTV-12 社会与法 - 官方CDN,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?BR=td
+CCTV-12 社会与法 - 央视网[私有协议],cctv://cctv12
+CCTV-12 社会与法 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv12
+CCTV-13 新闻 - 央视频[私有协议],yspweb://cctv13
+CCTV-13 新闻 - 央视频备用[私有协议],ysp://cctv13
+CCTV-13 新闻 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+CCTV-13 新闻 - 官方CDN,https://ldncctvwbcdks.v.kcdnvip.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td
+CCTV-13 新闻 - 央视网[私有协议],cctv://cctv13
+CCTV-13 新闻 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv13
+CCTV-14 少儿 - 央视频[私有协议],yspweb://cctv14
+CCTV-14 少儿 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+CCTV-14 少儿 - 官方CDN,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv14_1/index.m3u8?BR=td
+CCTV-14 少儿 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv14
+CCTV-15 音乐 - 央视频[私有协议],yspweb://cctv15
+CCTV-15 音乐 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+CCTV-15 音乐 - 官方CDN,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8?BR=td
+CCTV-15 音乐 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv15
+CCTV-16 奥林匹克 - 央视频[私有协议],yspweb://cctv16
+CCTV-16 奥林匹克 - 官方CDN,https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv16_1/index.m3u8?BR=td
+CCTV-16 奥林匹克 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv16
+CCTV-17 农业 - 央视频[私有协议],yspweb://cctv17
+CCTV-17 农业 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+CCTV-17 农业 - 官方CDN,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?BR=td
+CCTV-17 农业 - 央视网[私有协议],cctv://cctv17
+CCTV-17 农业 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cctv17
+浙江卫视 - 央视频[私有协议],yspweb://zjws
+浙江卫视 - 央视频备用[私有协议],ysp://zjws
+浙江卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
+浙江卫视 - 官方CDN,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+浙江卫视 - 官方直播[私有协议],zjtv://zjws
+浙江卫视 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/zhejiang
+浙江卫视,http://gd.wsd.gd.cn:1698/hls/36/index.m3u8
+Discovery 探索 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/Discovery
+湖南卫视 - 央视频[私有协议],yspweb://hnws
+湖南卫视 - 央视频备用[私有协议],ysp://hnws
+湖南卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
+湖南卫视 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/hunan
+湖南卫视,http://gd.wsd.gd.cn:1698/hls/35/index.m3u8
+江苏卫视 - 央视频[私有协议],yspweb://jsws
+江苏卫视 - 央视频备用[私有协议],ysp://jsws
+江苏卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
+江苏卫视 - 官方直播[私有协议],jstv://jsws
+江苏卫视 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/jiangsu
+江苏卫视,http://gd.wsd.gd.cn:1698/hls/37/index.m3u8
+东方卫视 - 央视频[私有协议],yspweb://dfws
+东方卫视 - 央视频备用[私有协议],ysp://dfws
+东方卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
+东方卫视 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/dongfang
+东方卫视 - 720P,http://by4.nty.tv189.cn/live/tm-xpdfws-2000k.m3u8
+CHC影迷电影 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/chchd
+CHC影迷电影 - 咪咕[私有协议],migu://952383261
+CHC动作电影 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/chcaction
+CHC动作电影,http://gd.wsd.gd.cn:1698/hls/99/index.m3u8
+CHC家庭影院 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/CHCHomeTheater
+天映經典 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/CelestialClassicMovies
+HBO 家庭影院 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/HBOfamilyHD
+HBO 强档影院 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/HBOHitsHD
+HBO 原创影院 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/HBOSignature
+天映频道 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/CELESTIALHD
+私人影院 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cinep
+HBO - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/hbotw
+動物星球 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/dwxq
+Now 爆谷台 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/nowbg
+NOW 星影台 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/bgxy
+CN 卡通 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cnkt
+ROCK 动作电影 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/ROCKAction
+MTV - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/mtvhd
+CINEMAX - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cinemax
+BBC Lifestyle - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/BBCLifestyle
+CatchPlay 电影台 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/CatchPlay
+北京卫视 - 央视频[私有协议],yspweb://bjws
+北京卫视 - 央视频备用[私有协议],ysp://bjws
+北京卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
+湖北卫视 - 央视频[私有协议],yspweb://hbws
+湖北卫视 - 央视频备用[私有协议],ysp://hbws
+湖北卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
+广东卫视 - 央视频[私有协议],yspweb://gdws
+广东卫视 - 央视频备用[私有协议],ysp://gdws
+广东卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
+广东卫视 - 官方直播[私有协议],gdtv://gdws
+广西卫视 - 央视频[私有协议],yspweb://gxws
+广西卫视 - 央视频备用[私有协议],ysp://gxws
+广西卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
+广西卫视 - 官方直播[私有协议],gxtv://gxws
+黑龙江卫视 - 央视频[私有协议],yspweb://hljws
+黑龙江卫视 - 央视频备用[私有协议],ysp://hljws
+黑龙江卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+黑龙江卫视 - 官方CDN,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+海南卫视 - 央视频[私有协议],yspweb://hnws2
+海南卫视 - 央视频备用[私有协议],ysp://hnws2
+海南卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
+海南卫视 - 官方直播[私有协议],hnntv://hnws
+重庆卫视 - 央视频[私有协议],yspweb://cqws
+重庆卫视 - 央视频备用[私有协议],ysp://cqws
+重庆卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
+深圳卫视 - 央视频[私有协议],yspweb://szws
+深圳卫视 - 央视频备用[私有协议],ysp://szws
+深圳卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
+深圳卫视,http://gd.wsd.gd.cn:1698/hls/39/index.m3u8
+四川卫视 - 央视频[私有协议],yspweb://scws
+四川卫视 - 央视频备用[私有协议],ysp://scws
+四川卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+四川卫视 - 官网CDN[私有协议],msplay://1.14.254.183:9123/play/sctv/sctv1
+河南卫视 - 央视频[私有协议],yspweb://henanws
+河南卫视 - 央视频备用[私有协议],ysp://henanws
+河南卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
+河南卫视 - 官方直播[私有协议],hntv://hnws
+东南卫视 - 央视频[私有协议],yspweb://fjdnhz
+东南卫视 - 央视频备用[私有协议],ysp://fjdnhz
+东南卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
+东南卫视 - 官方直播[私有协议],fjtv://dnws
+贵州卫视 - 央视频[私有协议],yspweb://gzhws
+贵州卫视 - 央视频备用[私有协议],ysp://gzhws
+贵州卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
+贵州卫视 - 官网720P,https://qnhi-hls.gzstv.com/livegztv-hi/CH01_hd.m3u8
+贵州卫视 - 官方直播[私有协议],gzstv://gzws
+江西卫视 - 央视频[私有协议],yspweb://jxws
+江西卫视 - 央视频备用[私有协议],ysp://jxws
+江西卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
+江西卫视 - 官方直播[私有协议],jxtv://jxws
+辽宁卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
+辽宁卫视 - 央视频[私有协议],yspweb://lnws
+辽宁卫视 - 央视频备用[私有协议],ysp://lnws
+安徽卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
+安徽卫视 - 央视频[私有协议],yspweb://ahws
+安徽卫视 - 央视频备用[私有协议],ysp://ahws
+安徽卫视 - 官方直播[私有协议],ahtv://ahws
+河北卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
+河北卫视 - 央视频[私有协议],yspweb://hbws2
+河北卫视 - 央视频备用[私有协议],ysp://hbws2
+河北卫视 - 官方直播[私有协议],hebtv://hbws
+山东卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
+山东卫视 - 央视频[私有协议],yspweb://sdws
+山东卫视 - 央视频备用[私有协议],ysp://sdws
+山东卫视 - 官方直播[私有协议],iqilu://sdws
+山东卫视 - 官方直播[私有协议],sdtv://sdws
+天津卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
+天津卫视 - 央视频[私有协议],yspweb://tjws
+天津卫视 - 央视频备用[私有协议],ysp://tjws
+吉林卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
+吉林卫视 - 央视频[私有协议],yspweb://jlws
+吉林卫视 - 央视频备用[私有协议],ysp://jlws
+陕西卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
+陕西卫视 - 央视频[私有协议],yspweb://shanxiws
+陕西卫视 - 央视频备用[私有协议],ysp://shanxiws
+陕西卫视 - 官方直播[私有协议],sxtv://sxws
+宁夏卫视 - 央视频[私有协议],yspweb://nxws
+宁夏卫视 - 央视频备用[私有协议],ysp://nxws
+宁夏卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
+宁夏卫视 - 官方CDN,https://hls.nxhhy.cn/live/nxws1M.m3u8
+内蒙古卫视 - 官网高清[私有协议],nmtv://nmgws
+内蒙古卫视 - 央视频[私有协议],yspweb://nmgws
+内蒙古卫视 - 央视频备用[私有协议],ysp://nmgws
+内蒙古卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
+云南卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
+云南卫视 - 央视频[私有协议],yspweb://ynws
+云南卫视 - 央视频备用[私有协议],ysp://ynws
+云南卫视 - 官方直播[私有协议],yntv://ynws
+山西卫视 - 黄河Plus[私有协议],sxrtv://sxws
+山西卫视 - 央视频[私有协议],yspweb://shanxiws2
+山西卫视 - 央视频备用[私有协议],ysp://shanxiws2
+山西卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/SXWS/SXWS.m3u8
+青海卫视 - 央视频[私有协议],yspweb://qhws
+青海卫视 - 央视频备用[私有协议],ysp://qhws
+青海卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
+甘肃卫视 - 官方CDN,https://live.gstv.com.cn/live/oxfhvoy.m3u8
+甘肃卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
+甘肃卫视 - 央视频[私有协议],yspweb://gsws
+甘肃卫视 - 央视频备用[私有协议],ysp://gsws
+兵团卫视 - 央视频[私有协议],yspweb://btws
+兵团卫视 - 央视频备用[私有协议],ysp://btws
+兵团卫视 - 官网高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8
+兵团卫视 - 官方直播[私有协议],btzx://btws
+西藏卫视 - 官网高清[私有协议],msplay://1.14.254.183:9123/play/xztv/xzws
+西藏卫视 - 央视频[私有协议],yspweb://xzws
+西藏卫视 - 央视频备用[私有协议],ysp://xzws
+西藏卫视 - 官网高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
+新疆卫视 - 央视频[私有协议],yspweb://?cnlid=2050898603&livepid=600152138
+新疆卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
+新疆卫视 - 官网高清[私有协议],xjtv://xjws
+CCTV-4K - 央视频[私有协议],yspweb://cctv4k
+CCTV-4K - 央视网[私有协议],cctv://cctv4k
+CCTV-8K 超高清 - 央视频[私有协议],yspweb://cctv8k
+CCTV-8K 超高清 - 央视频备用[私有协议],ysp://cctv8k
+CCTV-16(4K) - 央视频[私有协议],yspweb://cctv164k
+东方卫视4K - 视觉中国[私有协议],cav://sh4k
+东方卫视4K - 官方CDN,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+浙江卫视4K - 官方CDN,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+浙江卫视4K - 视觉中国[私有协议],cav://zj4k
+湖南卫视4K - 官方CDN,http://ottalhd.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.ts
+湖南卫视4K - 视觉中国[私有协议],cav://hn4k
+南国都市4K - 官方直播[私有协议],gztv://nanguodushi
+山东卫视4K - 官方直播[私有协议],sdtv://sdws4k
+山东卫视4K - 视觉中国[私有协议],cav://sd4k
+江苏卫视4K - 官方直播[私有协议],jstv://jsws4k
+江苏卫视4K - 视觉中国[私有协议],cav://js4k
+广东4K超高清 - 官方直播[私有协议],gdtv://gd4k
+湖南国际 - 官方直播[私有协议],mgtv://229
+湖南爱晚 - 官方直播[私有协议],mgtv://261
+湖南经视 - 官方直播[私有协议],mgtv://280
+湖南都市 - 官方直播[私有协议],mgtv://346
+湖南电影 - 官方直播[私有协议],mgtv://221
+湖南电视剧 - 官方直播[私有协议],mgtv://484
+长沙新闻综合 - 官方直播[私有协议],mgtv://269
+长沙政法 - 官方直播[私有协议],mgtv://254
+快乐垂钓 - 官方直播[私有协议],mgtv://218
+快乐垂钓,http://gd.wsd.gd.cn:1698/hls/74/index.m3u8
+金鹰纪实 - 官方直播[私有协议],mgtv://316
+广东珠江 - 官方直播[私有协议],gdtv://gdzj
+广东珠江 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/gdzj
+广东珠江 - 咪咕[私有协议],migu://639731952
+广东珠江 - 移动,http://8.138.7.223/tv/gdzj.m3u8
+广东新闻 - 官方直播[私有协议],gdtv://gdxw
+广东新闻,http://gd.wsd.gd.cn:1698/hls/11/index.m3u8
+广东民生 - 官方直播[私有协议],gdtv://gdms
+广东民生,http://gd.wsd.gd.cn:1698/hls/10/index.m3u8
+广东体育 - P2P线路[私有协议],mshd://p2p.aliiptv.com/live/gdty
+广东体育 - 官方直播[私有协议],gdtv://gdty
+大湾区卫视 - 官方直播[私有协议],gdtv://dwqws
+大湾区卫视,http://gd.wsd.gd.cn:1698/hls/15/index.m3u8
+天映 CM+ - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/cm
+广东影视 - 官方直播[私有协议],gdtv://gdys
+广东影视 - 广东电信,http://gd.wsd.gd.cn:1698/hls/16/index.m3u8
+广东少儿 - 官方直播[私有协议],gdtv://gdse
+广东少儿 - 广东电信,http://gd.wsd.gd.cn:1698/hls/17/index.m3u8
+岭南戏曲 - 官方直播[私有协议],gdtv://lnxq
+岭南戏曲,http://gd.wsd.gd.cn:1698/hls/75/index.m3u8
+甘肃文化影视 - 官方CDN,https://live.gstv.com.cn/live/lg2va3a.m3u8
+甘肃少儿 - 官方CDN,https://live.gstv.com.cn/live/456r6be.m3u8
+甘肃科教 - 官网高清,https://live.gstv.com.cn/live/8lr1gvm.m3u8
+甘肃公共应急 - 官方CDN,https://live.gstv.com.cn/live/c6gljof.m3u8
+甘肃移动 - 官网高清,https://live.gstv.com.cn/live//j6od116.m3u8
+江西都市 - 官方直播[私有协议],jxtv://jxds
+江西经济生活 - 官方直播[私有协议],jxtv://jxjs
+江西公共农业 - 官方直播[私有协议],jxtv://jxgg
+江西少儿 - 官方直播[私有协议],jxtv://jxse
+江西新闻 - 官方直播[私有协议],jxtv://jxxw
+江苏城市 - 官方直播[私有协议],jstv://jscs
+江苏新闻 - 官方直播[私有协议],jstv://jsxw
+江苏综艺 - 官方直播[私有协议],jstv://jszy
+江苏影视 - 官方直播[私有协议],jstv://jsys
+江苏体育休闲 - 官方直播[私有协议],jstv://jsxx
+江苏教育 - 官方直播[私有协议],jstv://jsjy
+江苏国际 - 官方直播[私有协议],jstv://jsgj
+优漫卡通 - 官方直播[私有协议],jstv://ymkt
+优漫卡通 - 广东电信,http://gd.wsd.gd.cn:1698/hls/90/index.m3u8
+吉林都市 - 官方直播[私有协议],jltv://jlds
+吉林生活 - 官方直播[私有协议],jltv://jlsh
+吉林影视 - 官方直播[私有协议],jltv://jlys
+吉林乡村 - 官方直播[私有协议],jltv://jlxc
+吉林综艺文化 - 官方直播[私有协议],jltv://jlzy
+延边卫视 - 官方直播,http://srs.iyb983.cn/video/CYS/index.m3u8
+延边卫视 - 官方CDN,http://stream2.jlntv.cn/jlyb/sd/live.m3u8?_upt=c270566b1743067014
+长春综合 - 官方CDN,http://stream2.jlntv.cn/jlcc/sd/live.m3u8?_upt=5f130ed71743082723
+广西综艺旅游 - 官方直播[私有协议],gxtv://gxzy
+广西都市 - 官方直播[私有协议],gxtv://gxds
+广西影视 - 官方直播[私有协议],gxtv://gxys
+广西新闻 - 官方直播[私有协议],gxtv://gxxw
+广西国际 - 官方直播[私有协议],gxtv://gxgj
+广州综合 - 官方直播[私有协议],gztv://zonghes
+广州新闻 - 官方直播[私有协议],gztv://xinwen
+广州新闻,http://gd.wsd.gd.cn:1698/hls/63/index.m3u8
+山东齐鲁 - 官方直播[私有协议],iqilu://sdql
+山东齐鲁 - 官方直播[私有协议],sdtv://sdql
+山东新闻 - 官方直播[私有协议],iqilu://sdxw
+山东新闻 - 官方直播[私有协议],sdtv://sdxw
+山东体育休闲 - 官方直播[私有协议],iqilu://sdty
+山东体育休闲 - 官方直播[私有协议],sdtv://sdty
+山东生活 - 官方直播[私有协议],iqilu://sdsh
+山东生活 - 官方直播[私有协议],sdtv://sdsh
+山东综艺 - 官方直播[私有协议],iqilu://sdzy
+山东综艺 - 官方直播[私有协议],sdtv://sdzy
+山东农科 - 官方直播[私有协议],iqilu://sdnk
+山东农科 - 官方直播[私有协议],sdtv://sdnk
+山东文旅 - 官方直播[私有协议],iqilu://sdwl
+山东文旅 - 官方直播[私有协议],sdtv://sdwl
+山东少儿 - 官方直播[私有协议],iqilu://sdse
+山东少儿 - 官方直播[私有协议],sdtv://sdse
+陕西新闻资讯 - 官方直播[私有协议],sxtv://sxxwzx
+陕西都市青春 - 官方直播[私有协议],sxtv://sxdsqc
+陕西体育休闲 - 官方直播[私有协议],sxtv://sxtyxx
+云南都市 - 官网720P,http://hwapi.yntv.net/62hdvf/rjwt14.m3u8
+云南都市 - 官方直播[私有协议],yntv://ynds
+云南康旅 - 官网720P,http://hwapi.yntv.net/62hdvf/227q43.m3u8
+云南康旅 - 官方直播[私有协议],yntv://ynkl
+云南娱乐 - 官网720P,https://hwapi.yntv.cn/62hdvf/q9vs1b.m3u8
+云南澜湄国际 - 官方直播[私有协议],yntv://ynlm
+钱江都市 - 官方直播[私有协议],zjtv://qjds
+浙江经济生活 - 官方直播[私有协议],zjtv://zjjs
+浙江教科影视 - 官方直播[私有协议],zjtv://zjjk
+浙江民生休闲 - 官方直播[私有协议],zjtv://zjms
+浙江新闻 - 官方直播[私有协议],zjtv://zjxw
+浙江少儿 - 官方直播[私有协议],zjtv://zjse
+浙江国际 - 官方直播[私有协议],zjtv://zjgj
+之江纪录 - 官方直播[私有协议],zjtv://zjjl
+河南都市 - 官方直播[私有协议],hntv://hnds
+河南民生 - 官方直播[私有协议],hntv://hnms
+河南新闻 - 官方直播[私有协议],hntv://hnxw
+河南公共 - 官方直播[私有协议],hntv://hngg
+河南梨园 - 官方直播[私有协议],hntv://hnly
+文物宝库 - 官方直播[私有协议],hntv://wwbk
+武术世界 - 官方直播[私有协议],hntv://wspd
+郑州新闻综合 - 官方直播[私有协议],hntv://zzxw
+黑龙江影视 - 官方CDN,https://idclive.hljtv.com:4430/live/hljys_hd.m3u8
+黑龙江文体 - 官方CDN,https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8
+黑龙江都市 - 官方CDN,https://idclive.hljtv.com:4430/live/dushi_hd.m3u8
+黑龙江新闻法治 - 官方CDN,https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8
+黑龙江农业科教 - 官方CDN,https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
+北京文艺 - 北京时间[私有协议],msplay://1.14.254.183:9123/play/btime/bjwy
+北京纪实 - 北京时间[私有协议],msplay://1.14.254.183:9123/play/btime/bjjs
+北京影视 - 北京时间[私有协议],msplay://1.14.254.183:9123/play/btime/bjys
+北京财经 - 北京时间[私有协议],msplay://1.14.254.183:9123/play/btime/bjcj
+北京生活 - 北京时间[私有协议],msplay://1.14.254.183:9123/play/btime/bjsh
+北京新闻 - 北京时间[私有协议],msplay://1.14.254.183:9123/play/btime/bjxw
+卡酷少儿 - 北京时间[私有协议],msplay://1.14.254.183:9123/play/btime/bjkk
+卡酷少儿 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KAKU/G_KAKU.m3u8
+山西黄河 - 黄河Plus[私有协议],sxrtv://sxhh
+山西经济与科教 - 黄河Plus[私有协议],sxrtv://sxjj
+山西影视 - 黄河Plus[私有协议],sxrtv://sxys
+山西社会与法治 - 黄河Plus[私有协议],sxrtv://sxshfz
+山西文体生活 - 黄河Plus[私有协议],sxrtv://sxgg
+金鹰卡通 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8
+金鹰卡通 - 官方直播[私有协议],mgtv://287
+金鹰卡通 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/hnjykt
+嘉佳卡通 - 官方直播[私有协议],gdtv://jjkt
+嘉佳卡通 - 咪咕[私有协议],migu://614952364
+中国教育 - 央视频[私有协议],yspweb://cetv1
+中国教育 - 央视频备用[私有协议],ysp://cetv1
+中国教育 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-1-HQ/G_CETV-1-HQ.m3u8
+中国教育 - 官方直播[私有协议],gxtv://cetv1
+CETV-2 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-2/G_CETV-2.m3u8
+CETV-2 - 官方直播[私有协议],gxtv://cetv2
+CETV-2 - 天翼云,http://by4.nty.tv189.cn/live/tm-yszgjy2-4000k.m3u8
+CETV-4 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-4/G_CETV-4.m3u8
+CETV-4 - 官方直播[私有协议],gxtv://cetv4
+CETV-4 - 天翼云,http://by4.nty.tv189.cn/live/tm-yszgjy4-4000k.m3u8
+农林卫视 - 官方直播[私有协议],sxtv://nlws
+国学频道 - 央视频[私有协议],yspweb://gxpd
+国学频道 - 央视频备用[私有协议],ysp://gxpd
+三沙卫视 - 官方直播[私有协议],hnntv://ssws
+海峡卫视 - 官方直播[私有协议],fjtv://hxws
+山东教育 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8
+山东教育 - 官方CDN,https://livebs.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
+贵州公共 - 官网720P,https://qnhi-hls.gzstv.com/livegztv-hi/CH02_hi.m3u8
+贵州公共 - 官方直播[私有协议],gzstv://gzgg
+贵州影视文艺 - 官网720P,https://qnhi-hls.gzstv.com/livegztv-hi/CH03_hi.m3u8
+贵州影视文艺 - 官方直播[私有协议],gzstv://gzys
+贵州大众生活 - 官网720P,https://qnhi-hls.gzstv.com/livegztv-hi/CH04_hi.m3u8
+贵州大众生活 - 官方直播[私有协议],gzstv://gzdz
+贵州生态乡村 - 官网720P,https://qnhi-hls.gzstv.com/livegztv-hi/CH05_hi.m3u8
+贵州生态乡村 - 官方直播[私有协议],gzstv://gzst
+贵州科教健康 - 官网720P,https://qnhi-hls.gzstv.com/livegztv-hi/CH06_hi.m3u8
+贵州科教健康 - 官方直播[私有协议],gzstv://gzkj
+福建综合 - 官方直播[私有协议],fjtv://fjzh
+贵州经济 - 官网720P,https://qnhi-hls.gzstv.com/livegztv-hi/CH09_hi.m3u8
+福建新闻 - 官方直播[私有协议],fjtv://fjxw
+福建文旅体育 - 官方直播[私有协议],fjtv://fjly
+福建少儿 - 官方直播[私有协议],fjtv://fjse
+海南自贸 - 官方直播[私有协议],hnntv://hnzm
+海南新闻 - 官方直播[私有协议],hnntv://hnxw
+海南社会与法 - 官方直播[私有协议],hnntv://hnsf
+海南文旅 - 官方直播[私有协议],hnntv://hnwl
+海南少儿 - 官方直播[私有协议],hnntv://hnse
+安徽经济生活 - 官方直播[私有协议],ahtv://ahjj
+安徽综艺体育 - 官方直播[私有协议],ahtv://ahzy
+安徽影视 - 官方直播[私有协议],ahtv://ahys
+安徽公共 - 官方直播[私有协议],ahtv://ahgg
+安徽农业科教 - 官方直播[私有协议],ahtv://ahnk
+安徽国际 - 官方直播[私有协议],ahtv://ahgj
+河北经济生活 - 官方直播[私有协议],hebtv://hbjj
+河北都市 - 官方直播[私有协议],hebtv://hbds
+河北影视剧 - 官方直播[私有协议],hebtv://hbys
+河北少儿科教 - 官方直播[私有协议],hebtv://hbse
+河北农民 - 官方直播[私有协议],hebtv://hbnm
+CCTV-5+ 体育赛事 - 央视频[私有协议],yspweb://cctv5p
+CCTV-5+ 体育赛事 - 央视频备[私有协议],ysp://cctv5p
+CCTV-5+ 体育赛事 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
+重温经典 - 官网CDN,http://8.138.7.223/tv/cwjd.php
+美亚电影HD - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/MEIYACN
+怀旧剧场 - 央视频[私有协议],yspweb://cctvhjjc
+风云剧场 - 央视频[私有协议],yspweb://cctvfyjc
+第一剧场 - 央视频[私有协议],yspweb://cctvdyjc
+风云音乐 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/fyyy
+风云足球 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/fyzq
+央视台球 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/ystq
+高尔夫网球 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/gefwq
+苏州新闻,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+苏州经济,https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+苏州文化,https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
+苏州电影,https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+苏州生活,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+厦门卫视 - GITV高清,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
+汕头综合[私有协议],msplay://1.14.254.183:9123/play/sttv/stxw
+汕头经济生活[私有协议],msplay://1.14.254.183:9123/play/sttv/stjj
+汕尾综合 - 官网高清,https://iswtv.swrtv.com/live/xwzhpd.m3u8
+广东科技,http://gd.wsd.gd.cn:1698/hls/14/index.m3u8
+中山综合 - 官网高清,http://v.zsbtv.com.cn/lsdream/qTl38me/1000/live.m3u8
+江门综合[私有协议],msplay://1.14.254.183:9123/play/jmtv/jmzh
+东莞新闻综合,https://stream.sun0769.com/dgrtv1/mp4tv1_1500/index.m3u8
+KIX HD - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/kix
+北京卫视4K - 北京时光[私有协议],msplay://1.14.254.183:9123/play/btime/bjws4k
+北京卫视4K - 官网高清[私有协议],cav://btv4k
+广东卫视4K - 视觉中国[私有协议],cav://gd4k
+深圳卫视4K - 视觉中国[私有协议],cav://sz4k
+四川卫视4K - 视觉中国[私有协议],cav://sc4k
+四川卫视4K - 官网CDN[私有协议],msplay://1.14.254.183:9123/play/sctv/sc4k
+POPC - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/popc
+Trill 恐怖台 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/Trill
+卫视电影台 - P2P高清[私有协议],mshd://p2p.aliiptv.com/live/xingkong
+重庆卫视4K - 官网高清,https://lwhtest.cbgcloud.cn/live/cqtv_4k_test.m3u8
+重庆卫视4K - 视觉中国[私有协议],cav://cqws4k
+贵州卫视4K - 官网高清,https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+贵州卫视4K - 视觉中国[私有协议],cav://gzws4k
+天津卫视4K - 视觉中国[私有协议],cav://tjws4k
+辽宁卫视4K - 视觉中国[私有协议],cav://lnws4k
+四川经济 - 官网高清[私有协议],msplay://1.14.254.183:9123/play/sctv/sctv2
+四川文旅体育[私有协议],msplay://1.14.254.183:9123/play/sctv/sctv3
+四川新闻[私有协议],msplay://1.14.254.183:9123/play/sctv/sctv4
+四川影视文艺[私有协议],msplay://1.14.254.183:9123/play/sctv/sctv5
+四川星空购物[私有协议],msplay://1.14.254.183:9123/play/sctv/sctv6
+四川妇女儿童[私有协议],msplay://1.14.254.183:9123/play/sctv/sctv7
+四川乡村[私有协议],msplay://1.14.254.183:9123/play/sctv/sctv9
+康巴卫视[私有协议],msplay://1.14.254.183:9123/play/sctv/kangba
+重庆新闻[私有协议],msplay://1.14.254.183:9123/play/cqtv/cqxw
+新疆维吾尔语新闻综合 - 官网高清[私有协议],xjtv://xjwyzh
+新疆哈萨克语新闻综合 - 官网高清[私有协议],xjtv://xjhyzh
+新疆汉语综艺 - 官网高清[私有协议],xjtv://xjzy
+新疆维吾尔语影视 - 官网高清[私有协议],xjtv://xjwyys
+新疆体育健康 - 官网高清[私有协议],xjtv://xjtyjk
+新疆少儿 - 官网高清[私有协议],xjtv://xjse
+贵州移动电视 - 官网720P,https://qnhi-hls.gzstv.com/livegztv-hi/CH13_hi.m3u8
+内蒙古蒙语 - 官网高清,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
+内蒙古蒙语[私有协议],nmtv://nmgmyws
+内蒙古新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1769652054950003.m3u8
+内蒙古新闻综合[私有协议],nmtv://nmgxw
+内蒙古经济生活 - 官网高清,http://play1-qk.nmtv.cn/live/1769652200508020.m3u8
+内蒙古经济生活[私有协议],nmtv://nmgjj
+内蒙古少儿 - 官网高清,http://play1-qk.nmtv.cn/live/1769652083789030.m3u8
+内蒙古少儿[私有协议],nmtv://nmgse
+内蒙古文体娱乐 - 官网高清,http://play1-qk.nmtv.cn/live/1769652136365000.m3u8
+内蒙古文体娱乐[私有协议],nmtv://nmgwt
+内蒙古农牧 - 官网高清,http://play1-qk.nmtv.cn/live/1769652168071023.m3u8
+内蒙古农牧[私有协议],nmtv://nmgnm
+蒙古语文化  - 官网高清,http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
+蒙古语文化 [私有协议],nmtv://nmgwh
+楚雄新闻 - 官网720P,http://hwapi.yntv.net/ew265l/848y54.m3u8
+保山一套 - 官网720P,http://hwapi.yntv.net/7y80ii/7672o4.m3u8
+隆阳综合 - 官网720P,http://hwapi.yntv.net/5a6l75/0w8p8m.m3u8
+龙陵综合 - 官网720P,http://hwapi.yntv.net/ey0321/l0vlci.m3u8
+大理新闻综合 - 官网720P,http://hwapi.yntv.net/ew265l/n944fg.m3u8
+洱源综合 - 官网720P,http://hwapi.yntv.net/d117oe/mk98io.m3u8
+巍山综合 - 官网720P,http://hwapi.yntv.net/euxv6l/5q7637.m3u8
+云龙综合 - 官网720P,http://hwapi.yntv.net/b0231t/f502oq.m3u8
+玉溪新闻综合 - 官网720P,http://hwapi.yntv.net/r5fc3f/4kzlat.m3u8
+元江综合 - 官网720P,http://hwapi.yntv.net/vu7hkj/x6rer3.m3u8
+红河新闻综合 - 官网720P,http://hwapi.yntv.net/ew265l/b4v0s0.m3u8
+临沧一套 - 官网720P,http://hwapi.yntv.net/6tt654/1i495z.m3u8
+临沧二套 - 官网720P,http://hwapi.yntv.net/6tt654/drfs5s.m3u8
+耿马综合 - 官网720P,http://hwapi.yntv.net/48td74/1t0g2n.m3u8
+丽江新闻综合 - 官网720P,http://hwapi.yntv.net/ew265l/ke88o9.m3u8
+文山新闻综合 - 官网720P,http://hwapi.yntv.net/ew265l/29vf20.m3u8
+昭通一套 - 官网720P,http://hwapi.yntv.net/ew265l/5fkqnm.m3u8
+陆良电视台 - 官网720P,http://hwapi.yntv.net/9327b6/v8i7rf.m3u8
+呼和浩特新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
+包头新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
+乌海新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735546358166026.m3u8
+赤峰新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+呼伦贝尔新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735546791130040.m3u8
+兴安新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735546886977046.m3u8
+通辽新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735546745882037.m3u8
+锡林郭勒新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735546994821050.m3u8
+乌兰察布新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735546836103043.m3u8
+鄂尔多斯新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
+阿拉善新闻综合 - 官网高清,http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
+宁波新闻综合 - 官网1080P,http://l.cztvcloud.com/channels/lantian/sxchannel02/1080p.m3u8
+温州新闻综合 - 官网1080P,http://l.cztvcloud.com/channels/lantian/sxchannel03/1080p.m3u8
+绍兴新闻综合 - 官网1080P,http://l.cztvcloud.com/channels/lantian/sxchannel04/1080p.m3u8
+湖州新闻综合 - 官网1080P,http://l.cztvcloud.com/channels/lantian/sxchannel05/1080p.m3u8
+嘉兴新闻综合 - 官网1080P,http://l.cztvcloud.com/channels/lantian/sxchannel06/1080p.m3u8
+金华新闻综合 - 官网1080P,http://l.cztvcloud.com/channels/lantian/sxchannel07/1080p.m3u8
+衢州新闻综合 - 官网1080P,http://l.cztvcloud.com/channels/lantian/sxchannel08/1080p.m3u8
+丽水新闻综合 - 官网1080P,http://l.cztvcloud.com/channels/lantian/sxchannel09/1080p.m3u8
+台州新闻综合 - 官网1080P,http://l.cztvcloud.com/channels/lantian/sxchannel10/1080p.m3u8
+舟山新闻综合 - 官网1080P,http://l.cztvcloud.com/channels/lantian/sxchannel11/1080p.m3u8
+南京新闻综合 - 官方直播[私有协议],jstv://njxwzh
+南京新闻综合 - 官网高清,https://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
+无锡新闻综合 - 官方直播[私有协议],jstv://wxxwzh
+徐州新闻综合 - 官方直播[私有协议],jstv://xz1
+常州新闻综合 - 官方直播[私有协议],jstv://czxwzh
+南通新闻综合 - 官方直播[私有协议],jstv://ntxwzh
+连云港新闻综合 - 官方直播[私有协议],jstv://lygxw
+淮安综合 - 官方直播[私有协议],jstv://haxw
+盐城新闻综合 - 官方直播[私有协议],jstv://yc1
+扬州新闻综合 - 官网高清,https://zjtv-wshls.homecdn.com/live/8bb.m3u8
+镇江新闻综合 - 官网高清,https://zjtv-wshls.homecdn.com/live/2aa50.m3u8
+泰州新闻综合 - 官方直播[私有协议],jstv://tz1
+宿迁综合 - 官方直播[私有协议],jstv://sqzh
+西湖明珠 - 官方直播[私有协议],hztv://xhmz
+杭州生活 - 官方直播[私有协议],hztv://hzsh
+杭州影视 - 官方直播[私有协议],hztv://hzys
+杭州青少·体育 - 官方直播[私有协议],hztv://hzqs
+扬州民生 - 官网高清,https://yztv-wshls.yzbtv.cn/live/8bd.m3u8
+江都综合 - 官网高清,https://yztv-wshls.homecdn.com/live/8c1.m3u8
